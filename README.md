@@ -15,11 +15,11 @@ You started one agent. It started eleven friends. Now they all run the test suit
 
 AGK Wind is a tiny menu bar app with three modes and no opinions.
 
-| | Mode | Shortcut | What it does | What it feels like |
-| --- | --- | --- | --- | --- |
-| <img src="docs/auto.svg" width="32" alt=""> | **Auto** | ⌃⌥⌘A | macOS decides | A responsible adult is in charge |
-| <img src="docs/silent.svg" width="32" alt=""> | **Silent** | ⌃⌥⌘S | Fans at their minimum | "No, I'm not running anything. Why?" |
-| <img src="docs/blast.svg" width="32" alt=""> | **Blast** | ⌃⌥⌘B | Every fan at its maximum | Cleared for take-off |
+| Mode | Shortcut | What it does | What it feels like |
+| --- | --- | --- | --- |
+| <img src="docs/auto.svg" width="32" height="32" alt=""><br>**Auto** | ⌃⌥⌘A | macOS decides | A responsible adult is in charge |
+| <img src="docs/silent.svg" width="32" height="32" alt=""><br>**Silent** | ⌃⌥⌘S | Fans at their minimum | "No, I'm not running anything. Why?" |
+| <img src="docs/blast.svg" width="32" height="32" alt=""><br>**Blast** | ⌃⌥⌘B | Every fan at its maximum | Cleared for take-off |
 
 Open the menu and it shows the real speed of your fans, so you don't have to hold a hand against the vent like a doctor.
 
