@@ -1,4 +1,4 @@
-// AGK Wind: a menu bar switch for the fans. Auto, Silent or Blast.
+// AGK Wind: a menu bar switch for the fans. Silent, Auto or Blast.
 import AppKit
 
 final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {

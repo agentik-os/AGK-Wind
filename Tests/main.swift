@@ -30,7 +30,7 @@ spin(0.3)
 func item(_ title: String) -> NSMenuItem { delegate.status.menu!.items.first { $0.title == title }! }
 func titles() -> [String] { delegate.status.menu!.items.map { $0.isSeparatorItem ? "-" : $0.title } }
 check("menu shows the speed", titles()[0].hasPrefix("Fans at "))
-check("menu content", Array(titles().dropFirst()) == ["-", "Auto", "Silent", "Blast", "-", "Shortcuts…", "Hide Menu Icon", "-", "Quit AGK Wind"])
+check("menu content", Array(titles().dropFirst()) == ["-", "Silent", "Auto", "Blast", "-", "Shortcuts…", "Hide Menu Icon", "-", "Quit AGK Wind"])
 check("starts on Auto", item("Auto").state == .on && item("Silent").state == .off && item("Blast").state == .off)
 let all: NSEvent.ModifierFlags = [.control, .option, .shift, .command]
 let panel = delegate.panel!

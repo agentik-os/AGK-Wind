@@ -17,8 +17,8 @@ AGK Wind is a tiny menu bar app with three modes and no opinions.
 
 | Mode | Shortcut | What it does | What it feels like |
 | --- | --- | --- | --- |
-| <img src="docs/auto.svg" width="32" height="32" alt=""><br>**Auto** | ⌃⌥⌘A | macOS decides | A responsible adult is in charge |
 | <img src="docs/silent.svg" width="32" height="32" alt=""><br>**Silent** | ⌃⌥⌘S | Fans at their minimum | "No, I'm not running anything. Why?" |
+| <img src="docs/auto.svg" width="32" height="32" alt=""><br>**Auto** | ⌃⌥⌘A | macOS decides | A responsible adult is in charge |
 | <img src="docs/blast.svg" width="32" height="32" alt=""><br>**Blast** | ⌃⌥⌘B | Every fan at its maximum | Cleared for take-off |
 
 Open the menu and it shows the real speed of your fans, so you don't have to hold a hand against the vent like a doctor.
@@ -45,9 +45,9 @@ One MacBook Pro M5 Max, one afternoon, far too many agents:
 
 | Mode | Left fan | Right fan |
 | --- | --- | --- |
+| Silent, held for 8 seconds | 1,355 rpm | 1,354 rpm |
 | Auto | 5,772 rpm | 6,235 rpm |
 | Blast | 6,256 rpm | 6,758 rpm |
-| Silent, held for 8 seconds | 1,355 rpm | 1,354 rpm |
 
 **An honest note about Blast.** When the Mac is already cooking, Auto is close to the maximum and Blast adds only a little. Blast is most useful *before* the heat: press it, then release the agents. It goes up to the maximum Apple sets for each fan, and not beyond.
 
@@ -57,7 +57,7 @@ We worked on that part without jokes.
 
 - **Silent gives up before your processor does.** At 95 °C it hands the fans back to macOS. Below 80 °C it goes quiet again. The menu tells you when that happens.
 - **If the app quits or crashes, the fans return to Auto.** The same when its helper stops.
-- **The part that runs as administrator is tiny.** It knows three words: Auto, Silent, Blast. It listens only to the copy of AGK Wind you installed.
+- **The part that runs as administrator is tiny.** It knows three words: Silent, Auto, Blast. It listens only to the copy of AGK Wind you installed.
 - **Your Mac's own heat protection stays on**, in every mode.
 
 Tested on one Mac: a MacBook Pro M5 Max (`Mac17,10`) with macOS 27.2. Other chips use other names for the same sensors, so a mode may refuse to start there. Then the menu says why. [Tell us](https://github.com/agentik-os/AGK-Wind/issues) your model and what it said.
